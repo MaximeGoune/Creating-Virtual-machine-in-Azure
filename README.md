@@ -51,3 +51,18 @@ Inside the Virtual MAchine
 <img src="https://imgur.com/8f8PGeo.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 
+Stop the Virtual Machine
+
+On the virtual machine's Overview page, from the menu at the top, click Stop.
+
+<img src="https://imgur.com/jD8AifW.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+
+Delete the Virtual Machine
+
+<img src="https://imgur.com/XEtT9fL.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+
+
+
+
