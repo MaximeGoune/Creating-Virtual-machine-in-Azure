@@ -46,3 +46,8 @@ On the Connect page, click the Download RDP File button.
 <img src="https://imgur.com/4z7zEqK.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 
+Inside the Virtual MAchine 
+
+<img src="https://imgur.com/8f8PGeo.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+
